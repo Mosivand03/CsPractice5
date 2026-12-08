@@ -2,8 +2,6 @@
 // Tamrin 1
 // Dar in tamrin shomareh mah az sal darift mishavad
 // Nam fasl an mah namaiesh dadeh mishavad
-using System.Formats.Asn1;
-
 Console.Clear();
 System.Console.Write("Number: ");
 var number=Convert.ToInt32(Console.ReadLine());
